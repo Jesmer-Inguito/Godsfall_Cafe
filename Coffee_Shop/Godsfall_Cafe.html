@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Godsfall Café</title>
+    <link rel="icon" type="image" href="logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="Godsfall_Cafe.css"/>
+</head>
+<body>
+    <!-- Navbar -->
+     <nav class="navbar" id="main-nav">
+        <div class="brand" id="brand">GODSFALL</div>
+        <ul class="navlinks">
+            <li><a href="#" data-page="home" class="active">HOME</a></li>
+            <li><a href="#" data-page="about">ABOUT</a></li>
+            <li><a href="#" data-page="menu">MENU</a></li>
+            <li><a href="#" data-page="visit">VISIT</a></li>
+            <li><a href="#" data-page="reservation">RESERVATION</a></li>
+        </ul>
+     </nav>
+
+    <!-- Home -->
+     <div class="page active" id="home-page">
+        Main
+        <section class="hero">
+            <p class="text">Est. in the ruins of something greater</p>
+            <h1 class="name">GODS<span>FALL</span></h1>
+            <h3 class="sub">CAFÉ</h3>
+            <div class="divider">
+                <div class="line"></div>
+                <div class="dot"></div>
+                <div class="line"></div>
+            </div>
+            <p class="tagline">Even gods need somewhere to fall.</p>
+            <div class="button">
+                <a href="#" class="h-btn" data-page="menu">View Menu</a>
+                <a href="#" class="a-btn" data-page="about">Our Story</a>
+        </div>
+        </section>
+        <!-- Feature and Info Section -->
+        <div class="feature">
+            <div class="feature-item">
+                <span class="f-number">12+</span>
+                <span class="f-label">Signature items crafted in-house</span>
+            </div>
+            <div class="feature-item">
+                <span class="f-number">∞</span>
+                <span class="f-label">Reasons to come</span>
+            </div>
+            <div class="feature-item">
+                <span class="f-number">1</span>
+                <span class="f-label">Place where the mighty comes to rest</span>
+            </div>
+        </div>
+        <section class="info">
+            <div class="h-info">
+                <div>
+                    <span class="brief-desc">A BRIEF WORD</span>
+                    <h2 class="s-title">Where legend<br/>meets the cup</h2>
+                    <div class="s-divider"></div>
+                    <p class="i-body">
+                        Godsfall Café isn't just a place to drink coffee. It's a sanctuary — for the tired, the searching, and the ones who've seen too much of the world outside.<br/><br/>
+                        Every cup we pour carries intention. Every seat holds a story. Come in. Sit down. The world can wait.
+                    </p>
+                    <div class="h-info-btn">
+                        <a href="#" data-page="about" id="h-info-btn">Read Our Story</a>
+                    </div>
+                </div>
+                <div class="h-cards">
+                    <div class="h-card" id="h-card-1">
+                        <p class="h-card-name">The Fallen</p>
+                        <p class="h-card-desc">Our signature dark roast — unapologetic, bold, ancient.</p>
+                        <p class="h-card-price">₱ 180</p>
+                    </div>
+                    <div class="h-card" id="h-card-2">
+                        <p class="h-card-name">Ash and Gold</p>
+                        <p class="h-card-desc">18-hour cold brew with salted caramel and smoked vanilla.</p>
+                        <p class="h-card-price">₱ 220</p>
+                    </div>
+                    <div class="h-menu-btn">
+                        <a href="#" data-page="menu">VIEW FULL MENU →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Design -->
+         <section class="h-quote">
+            <div class="h-quote-bg">GODSFALL</div>
+            <div class="h-quote-inner">
+                <p class="h-quote-text">"A cup worth falling for."</p>
+                <div class="h-quote-divider">
+                    <div class="h-quote-line"></div>
+                    <span class="h-quote-txt">GODSFALL CAFÉ</span>
+                    <div class="h-quote-line"></div>
+                </div>
+                <a href="#" class="h-reserve-btn" data-page="reservation">BOOK A TABLE</a>
+            </div>
+         </section>
+     </div>
+
+     <!-- ABOUT -->
+    <div id="about-page" class="page">
+        <section class="a-hero">
+            <div class="about-bg">GODSFALL</div>
+            <div class="about-content">
+                <div class="about-text-block">
+                    <span class="section-text">WHO WE ARE</span>
+                    <h2 class="section-title">BREWED FROM <br/>THE ASHES</h2>
+                    <div class="about-sect-divider"></div>
+                    <div class="about-body">
+                        <p>Godsfall Café was born from a single belief — that the most sacred moments in life happen in quiet corners, over warm cups, between people who have carried something heavy into the world.</p>
+                        <br/>
+                        <p>We didn't set out to build a café. We set out to build a place worth falling into — somewhere the noise of the outside world couldn't follow you through the door.</p>
+                    </div>
+                </div>
+                <div class="about-frame">
+                    <div class="about-img">
+                        <img src="coffee.png">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PILLARS -->
+         <section class="a-values">
+            <div class="value-inner">
+                <div class="a-value-header">
+                    <span class="section-text">WHAT WE STAND FOR</span>
+                    <h2 class="section-title">OUR PILLARS</h2>
+                </div>
+            </div>
+            <div class="value-grid">
+                <div class="value-card">
+                    <span class="value-number">I</span>
+                    <p class="value-title">CRAFT</p>
+                    <p class="value-text">Every blend is chosen with intention. We source from small farms that treat their land and workers with the same reverence we give to the cup.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-number">II</span>
+                    <p class="value-title">STILLNESS</p>
+                    <p class="value-text">We believe the best café is one where time slows down. No rush, no noise — just you, the warmth, and whatever you needed to think through.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-number">III</span>
+                    <p class="value-title">STORY</p>
+                    <p class="value-text">Every person who walks through our door carries something. We honor that. Our space is built for people in the middle of something important.</p>
+                </div>
+            </div>
+         </section>
+
+        <!-- DESIGN -->
+         <section class="a-quote">
+            <div class="a-quote-inner">
+                <span class="section-text">A NOTE FROM THE FOUNDER</span>
+                <div class="quote">I named this place Godsfall because I believe that the moment something powerful comes down to earth — stripped of its armor, its title, its noise — that's when it becomes real. 
+                    That's what coffee does. It brings you back to the ground. It makes you human again.
+                </div>
+                <p class="quote-attr">— ICARUS, GODSFALL CAFÉ FOUNDER</p>
+                <div class="a-quote-btn">
+                    <a href="#" id="a-quote-btn" data-page="menu">EXPLORE THE MENU</a>
+                </div>
+            </div>
+         </section>
+    </div>
+
+    <!-- MENU -->
+    <div class="page" id="menu-page">
+        <section class="m-hero">
+            <div class="m-hero-bg"><span class="m-hero-bg-text">MENU</span></div>
+            <div class="m-hero-inner">
+                <span class="section-text">THE OFFERINGS</span>
+                <h2 class="section-title">OUR MENU</h2>
+                <div class="m-hero-divider"></div>
+                <p class="m-hero-content">Each drink is named for something that fell.
+                    Each one is worth the descent.
+                </p>
+            </div>
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-tab="coffee">COFFEE</button>
+                <button class="menu-tab" data-tab="non-coffee">NON-COFFEE</button>
+                <button class="menu-tab" data-tab="food">FOOD</button>
+                <button class="menu-tab" data-tab="limited">LIMITED</button>
+            </div>
+        </section>
+        
+        <!-- MENU TABS -->
+         <div class="menu-cat active" id="coffee-tab">
+            <div class="menu-cat-inner">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <p class="menu-card-num">01</p>
+                        <p class="menu-card-name">THE FALLEN</p>
+                        <p class="menu-card-desc">A double shot of dark roast, still warm from where it landed. 
+                            Unapologetic, bold, and ancient in its simplicity.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 180</span>
+                            <span class="menu-card-tag">ESPRESSO</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num">02</p>
+                        <p class="menu-card-name">ASH AND GOLD</p>
+                        <p class="menu-card-desc">Cold brew steeped for 18 hours, crowned with salted caramel and a whisper of smoked vanilla. 
+                            The drink of conquerors.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 220</span>
+                            <span class="menu-card-tag">COLD BREW</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num">03</p>
+                        <p class="menu-card-name">RELIC LATTE</p>
+                        <p class="menu-card-desc">Velvety oat milk, espresso, and a trace of cardamom. 
+                            Ancient warmth poured into a modern vessel.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 210</span>
+                            <span class="menu-card-tag">LATTE</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num">04</p>
+                        <p class="menu-card-name">EMBER RISE</p>
+                        <p class="menu-card-desc">Spiced chai with a shot of espresso, steamed whole milk, and crushed cinnamon on top. 
+                            Warmth that climbs.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 200</span>
+                            <span class="menu-card-tag">DIRTY CHAI</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num">05</p>
+                        <p class="menu-card-name">BLACK RITE</p>
+                        <p class="menu-card-desc">Pour-over, single origin, no additions. Served in silence. 
+                            For those who take their coffee the way they take their truth.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 190</span>
+                            <span class="menu-card-tag">POUR OVER</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num">06</p>
+                        <p class="menu-card-name">PARCHMENT</p>
+                        <p class="menu-card-desc">Honey latte with lavender, light roast espresso, and warm oat milk. 
+                            Written for quiet mornings that ask nothing of you.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 200</span>
+                            <span class="menu-card-tag">LATTE</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="menu-note">All espresso drinks can be made with oat, almond, or whole milk. Prices are inclusive of tax.</p>
+            </div>
+         </div>
+         <div class="menu-cat" id="non-coffee-tab">
+            <div class="menu-cat-inner">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <p class="menu-card-num">01</p>
+                        <p class="menu-card-name">JADE RUIN</p>
+                        <p class="menu-card-desc">Ceremonial matcha prepared with precision, blended with coconut milk and a touch of black sesame. 
+                            A ritual in a cup.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 190</span>
+                            <span class="menu-card-tag">MATCHA</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num">02</p>
+                        <p class="menu-card-name">MOONFALL</p>
+                        <p class="menu-card-desc">Butterfly pea flower latte with honey, oat milk, and a squeeze of yuzu. 
+                            Shifts color as you stir — like watching something change.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 200</span>
+                            <span class="menu-card-tag">FLORAL</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num">03</p>
+                        <p class="menu-card-name">IVORY THRONE</p>
+                        <p class="menu-card-desc">White chocolate steamer with Madagascar vanilla, steamed oat milk, and a dusting of sea salt. Gentle. 
+                            Unhurried. Royal.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 180</span>
+                            <span class="menu-card-tag">STEAMER</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num">04</p>
+                        <p class="menu-card-name">DARK OMEN</p>
+                        <p class="menu-card-desc">Activated charcoal lemonade with a hint of ginger and black pepper. 
+                            Strange. Refreshing. You won't regret it.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 170</span>
+                            <span class="menu-card-tag">LEMONADE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>
+         <div class="menu-cat" id="food-tab">
+            <div class="menu-cat-inner">
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <p class="menu-card-num">01</p>
+                        <p class="menu-card-name">RUINS TOAST</p>
+                        <p class="menu-card-desc">Thick sourdough with whipped ricotta, roasted fig, walnuts, and a drizzle of dark honey. 
+                            Built from beautiful scraps.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 190</span>
+                            <span class="menu-card-tag">TOAST</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num">02</p>
+                        <p class="menu-card-name">RELIC CROISSANT</p>
+                        <p class="menu-card-desc">Butter croissant filled with dark chocolate and sea salt caramel. 
+                            Baked fresh each morning until they're gone.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 150</span>
+                            <span class="menu-card-tag">PASTRY</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num">03</p>
+                        <p class="menu-card-name">EMBER BOWL</p>
+                        <p class="menu-card-desc">Warm oats with brown butter, toasted pecans, saffron honey, and burnt orange zest. 
+                            A morning ritual worth keeping.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 210</span>
+                            <span class="menu-card-tag">BREAKFAST</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num">04</p>
+                        <p class="menu-card-name">ANCIENT GRAINS PLATE</p>
+                        <p class="menu-card-desc">Warm farro salad with roasted beets, herbed goat cheese, 
+                            pomegranate seeds, and aged balsamic.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 240</span>
+                            <span class="menu-card-tag">SAVORY</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>
+         <div class="menu-cat" id="limited-tab">
+            <div class="menu-cat-inner">
+                <div class="limited-header">
+                    <span class="section-text">CURRENTLY SERVING</span>
+                    <h3 class="limited-title">SUMMER OF THE FALLEN</h3>
+                    <div class="limited-divider"></div>
+                    <p class="limited-content">Four limited drinks that only exist now. 
+                        Once they're gone, they return to wherever they came from.</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <p class="menu-card-num" id="limited-num">★ LIMITED</p>
+                        <p class="menu-card-name">SUNKEN CROWN</p>
+                        <p class="menu-card-desc">Mango cold brew with tajín rim, coconut foam, and a float of espresso. 
+                            Summer's last act before the fall.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 240</span>
+                            <span class="menu-card-tag">UNTIL SEPT</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num" id="limited-num">★ LIMITED</p>
+                        <p class="menu-card-name">GOD'S PEACH</p>
+                        <p class="menu-card-desc">Peach oolong latte with rosemary syrup, oat milk, and dried hibiscus on top. 
+                            Delicate. Fleeting. Deliberate.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 230</span>
+                            <span class="menu-card-tag">UNTIL SEPT</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num" id="limited-num">★ LIMITED</p>
+                        <p class="menu-card-name">ASHEN EMBER</p>
+                        <p class="menu-card-desc">Double espresso, steamed dark chocolate milk, smoked paprika, black sesame paste, 
+                            and a toasted marshmallow on top.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 230</span>
+                            <span class="menu-card-tag">COLD TREAT</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <p class="menu-card-num" id="limited-num">★ LIMITED</p>
+                        <p class="menu-card-name">GOLDEN DESCENT</p>
+                        <p class="menu-card-desc">20-hour cold brew, mango & passion fruit syrup, coconut water, 
+                            salted gold cream foam, edible gold flakes, and calamansi.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₱ 250</span>
+                            <span class="menu-card-tag">HOT TREAT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>
+    </div>
+
+    <!-- VISIT -->
+    <div class="page" id="visit-page">
+        <section class="v-hero">
+            <span class="section-text">FIND US</span>
+            <h2 class="section-title">HOURS & LOCATION</h2>
+            <div class="v-divider"></div>
+            <p class="v-hero-content">We're always here. The gods may have fallen, but we kept the doors open.</p>
+        </section>
+        <div class="visit-grid">
+            <div class="visit-card">
+                <span class="v-card-label">OPENING HOURS</span>
+                <p class="v-card-title">WHEN WE'RE HERE</p>
+                <div class="hours-list">
+                    <div class="hrs-row">
+                        <span class="hrs-day">MONDAY</span>
+                        <span class="hrs-time">7:00 AM – 9:00 PM</span>
+                    </div>
+                    <div class="hrs-row">
+                        <span class="hrs-day">TUESDAY</span>
+                        <span class="hrs-time">7:00 AM – 9:00 PM</span>
+                    </div>
+                    <div class="hrs-row">
+                        <span class="hrs-day">WEDNESDAY</span>
+                        <span class="hrs-time">7:00 AM – 10:00 PM</span>
+                    </div>
+                    <div class="hrs-row">
+                        <span class="hrs-day">THURSDAY</span>
+                        <span class="hrs-time">7:00 AM – 10:00 PM</span>
+                    </div>
+                    <div class="hrs-row">
+                        <span class="hrs-day">FRIDAY</span>
+                        <span class="hrs-time">7:00 AM – 11:00 PM</span>
+                    </div>
+                    <div class="hrs-row">
+                        <span class="hrs-day">SATURDAY</span>
+                        <span class="hrs-time">8:00 AM – 11:00 PM</span>
+                    </div>
+                    <div class="hrs-row">
+                        <span class="hrs-day">SUNDAY</span>
+                        <span class="hrs-time">9:00 AM – 8:00 PM</span>
+                    </div>
+                </div>
+            </div>
+            <div class="visit-card">
+                <span class="v-card-label">LOCATION</span>
+                <p class="v-card-title">WHERE TO FALL</p>
+                <div class="address">
+                    <p><strong>67 Agartha Street</strong><br/>Imus City, Cavite<br/>Philippines, 4103</p>
+                </div>
+                <div class="v-card-divider"></div>
+                <span class="v-card-label">CONTACT</span>
+                <p class="v-contact">
+                    godsfall_cafe@gmail.com<br/>
+                    +63 911 067 0420<br/>
+                    @godsfallcafe
+                </p>
+            </div>
+        </div>
+        <section class="contact-form">
+            <div class="c-form-inner">
+                <div class="contact-header">
+                    <span class="section-text" id="c-section-text">GET IN TOUCH</span>
+                    <h2 class="section-title" id="c-section-title">SEND A MESSAGE</h2>
+                </div>
+                <form id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group"><label class="form-label" id="c-form-label">YOUR NAME</label><input class="form-input" type="text" placeholder="How shall we address you?" required></div>
+                        <div class="form-group"><label class="form-label" id="c-form-label">EMAIL</label><input class="form-input" type="text" placeholder="your@email.com" required></div>
+                    </div>
+                    <div class="form-group"><label class="form-label" id="c-form-label">SUBJECT</label><input class="form-input" type="text" placeholder="What brings you here?" required></div>
+                    <div class="form-group"><label class="form-label" id="c-form-label">MESSAGE</label><textarea class="form-textarea" placeholder="Input your message..."></textarea></div>
+                    <button class="form-submit" id="contact-submit">SEND MESSAGE</button>
+                </form>
+            </div>
+        </section>
+        <section class="job-offer">
+            <div class="job-inner">
+                <span class="section-text">WORK WITH US</span>
+                <h2 class="section-title">WE ARE HIRING</h2>
+            </div>
+            <div class="job-grid">
+                <div class="job-card">
+                    <p class="job-name">BARISTA</p>
+                    <p class="job-desc">Crafts premium espresso beverages and latte art while providing a welcoming atmosphere for every guest.</p>
+                    <button class="job-submit">APPLY NOW</button>
+                </div>
+                <div class="job-card">
+                    <p class="job-name">CASHIER</p>
+                    <p class="job-desc">Manages front-of-house service and transactions with a friendly, efficient, and helpful attitude.</p>
+                    <button class="job-submit">APPLY NOW</button>
+                </div>
+                <div class="job-card">
+                    <p class="job-name">COOK</p>
+                    <p class="job-desc">Prepares and plates high-quality savory dishes using fresh ingredients in a fast-paced kitchen</p>
+                    <button class="job-submit">APPLY NOW</button>
+                </div>
+                <div class="job-card">
+                    <p class="job-name">BAKER</p>
+                    <p class="job-desc">Hand-crafts daily fresh breads and signature pastries from scratch in the early morning hours.</p>
+                    <button class="job-submit">APPLY NOW</button>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <!-- RESERVATION-->
+    <div class="page" id="reservation-page">
+        <section class="r-hero">
+            <span class="section-text">BOOK A TABLE</span>
+            <h2 class="section-title">RESERVATIONS</h2>
+            <div class="r-hero-divider"></div>
+            <p class="r-hero-content">Reserve your seat in the sanctuary. 
+                We hold space for those who ask for it.</p>
+        </section>
+        <div class="r-inner">
+            <div class="r-card">
+                <p class="r-card-title">COMPLETE YOUR RESERVATION</p>
+                <form id="reservation-form">
+                    <div class="form-row">
+                        <div class="form-group"><label class="form-label">FULL NAME</label><input class="form-input" type="text" placeholder="Your Name" required></div>
+                        <div class="form-group"><label class="form-label">EMAIL</label><input class="form-input" type="text" placeholder="your@email.com" required></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label class="form-label">DATE</label><input class="form-input" type="date" id="reserve-date"></div>
+                        <div class="form-group">
+                            <label class="form-label">TIME</label>
+                            <select class="form-select" required>
+                                <option value="">Select A Time</option>
+                                <option>7:00 AM</option><option>8:00 AM</option><option>9:00 AM</option>
+                                <option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option>
+                                <option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option>
+                                <option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option>
+                                <option>7:00 PM</option><option>8:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Party Size</label>
+                        <div class="party-size-grid">
+                            <div class="party-btn">1</div><div class="party-btn">2</div>
+                            <div class="party-btn">3</div><div class="party-btn">4</div>
+                            <div class="party-btn">5</div><div class="party-btn">6</div>
+                            <div class="party-btn">7</div><div class="party-btn">8+</div>
+                        </div>
+                    </div>
+                    <div class="form-group"><label class="form-label">Special Requests</label><textarea class="form-textarea" id="r-form-textarea"></textarea></div>
+                    <button class="form-submit" id="reserve-submit">CONFIRM RESERVATION</button>
+                </form>
+                <div class="success-message" id="reservation-success">
+                    <span class="success-icon">✦</span>
+                    <p>Your table has been reserved. A confirmation will be sent to your email. 
+                        We look forward to seeing you.</p>
+                </div>
+            </div>
+            <p class="reserve-note">Walk-ins are welcome but seats are not guaranteed. 
+                For parties of 8 or more, please call us directly.</p>
+        </div>
+    </div>
+
+         <!-- FOOTER -->
+    <footer id="main-footer">
+        <div class="f-inner">
+            <div class="f-brand">
+                <p class="f-logo">GODSFALL</p>
+                <p class="f-logo-attr">Café</p>
+                <p class="f-tagline">Even gods need somewhere to fall. Come rest with us.</p>
+            </div>
+            <div>
+                <p class="f-column-title">NAVIGATE</p>
+                <ul class="f-links">
+                    <li><a href="#" data-page="home">Home</a></li>
+                    <li><a href="#" data-page="about">About Us</a></li>
+                    <li><a href="#" data-page="menu">Menu</a></li>
+                    <li><a href="#" data-page="visit">Visit & Contact</a></li>
+                    <li><a href="#" data-page="reservation">Reservations</a></li>
+                </ul>
+            </div>
+            <div class="audio-section">
+                <p class="f-column-title">ADJUST THE VOLUME TO YOUR LIKING</p>
+                <div class="audio-ctrl">
+                    <button class="mute-btn" id="mute-btn">&#128264</button>
+                    <input type="range" id="vol-slider" min="0" max="1" step="0.01" value="0.2">
+                </div>
+                <div class="f-hours-block">
+                        <p class="f-column-title">HOURS TODAY</p>
+                        <p class="f-hour-text" id="f-hours">7:00 AM – 10:00 PM</p>
+                </div>
+            </div>
+        </div>
+        <div class="f-bottom">
+            <p class="f-copyright">© 2026 Godsfall Café. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AUDIO -->
+     <audio id="audio-player" preload="auto"></audio>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+    
+    <script src="Godsfall_Cafe.js"></script>
+</body>
+</html>

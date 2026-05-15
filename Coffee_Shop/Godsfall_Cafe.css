@@ -1,0 +1,1452 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --ash:#1A1612;
+    --roast:#2E2519;
+    --deep:#110D0A;
+    --ember:#7B4F28;
+    --gold:#C9973D;
+    --gold-light:#E8C46A;
+    --cream:#F2EAD3;
+    --cream-dim:#C8B99A;
+    --cream-faint:#8A7A66;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--gold);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--deep);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--cream);
+}
+
+body{
+    background: var(--ash);
+    color: var(--cream);
+    font-family: "EB Garamond", Georgia, serif;
+    height: 100vh;
+    overflow-x: hidden;
+    cursor: default;
+}
+
+body::before{
+    content: "";
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.015;
+    background-image: url("noise.jpg");
+}
+
+nav{
+    position: fixed;
+    height: 10%;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;
+    border-bottom: var(--roast) 2.5px solid;
+    transition: padding 0.3s;
+    background: var(--ash);
+    cursor: default;
+}
+
+.brand{
+    font-family: "Cinzel", serif;
+    font-size: 20px;
+    font-weight: 900;
+    color: var(--gold);
+    letter-spacing: 7px;
+    cursor: pointer;
+}
+
+.navlinks{
+    list-style: none;
+    display: flex;
+    gap: 0;
+}
+
+.navlinks li a{
+    text-decoration: none;
+    padding: 8px 20px;
+    display: block;
+    font-family: "EB Garamond", serif;
+    font-size: 13px;
+    color: var(--cream-dim);
+    letter-spacing: 3px;
+    transition: color 0.3s;
+    position: relative;
+}
+
+.navlinks li a::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+    right: 20px;
+    height: 0.5px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: transform 0.3s;
+}
+
+.navlinks li a:hover{
+    color: var(--gold);
+}
+.navlinks li a:hover::after , .navlinks li a.active::after{
+    transform: scaleX(1);}
+.navlinks li a.active{
+    color: var(--gold);
+}
+
+.page{
+    display: none;
+    opacity: 0;
+    min-height: 100vh;
+}
+
+.page.active{
+    display: block;
+    opacity: 1;
+}
+
+#home-page{
+    position: relative;
+}
+
+.hero{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 120px 40px 80px;
+    overflow: hidden;
+}
+
+.hero::before{
+    content: '';
+    position: absolute;
+    top: calc(50% + 50px);
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: -1;
+
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    border: 0.5px solid rgba(46, 37, 25, 0.12);
+
+    box-shadow:
+    0 0 0 100px rgba(46, 37, 25, 0.9),
+    0 0 0 200px rgba(46, 37, 25, 0.6),
+    0 0 0 300px rgba(46, 37, 25, 0.3),
+    0 0 0 400px rgba(46, 37, 25, 0.1);
+}
+
+.text{
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    font-size: 1rem;
+    letter-spacing: 4px;
+    color: var(--ember);
+    margin-bottom: 28px;
+}
+
+.name{
+    font-family: "Cinzel", serif;
+    font-size: 7rem;
+    font-weight: 900;
+    color: var(--cream);
+    letter-spacing: 6px;
+    line-height: 0.9;
+}
+
+.name span{color: var(--gold)}
+
+.sub{
+    font-family: "EB Garamond", serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    letter-spacing: 18px;
+    color: var(--cream-dim);
+    padding-bottom: 20px;
+}
+
+.divider{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.line{
+    width: 100px;
+    height: 0.5px;
+    background: var(--ember);
+}
+
+.dot{
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: var(--gold);
+}
+
+.tagline{
+    font-family: "EB Garamond", serif;
+    font-size: 1.75rem;
+    font-style: italic;
+    letter-spacing: 3px;
+    color: var(--cream-dim);
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+.button{
+    display: flex;
+    font-family: "Cinzel", serif;
+    letter-spacing: 5px;
+    font-size: 0.8rem;
+    gap: 30px;
+    padding-top: 20px;
+}
+
+.button a{
+    text-decoration: none;
+    display: inline-block;
+    background: var(--gold);
+    color: var(--deep);
+    border: 1px solid var(--gold);
+    padding: 15px 40px;
+    transition: all 0.3s;
+}
+
+.button a:hover{
+    color: var(--cream);
+    background: transparent;
+}
+
+.feature{
+    background: var(--roast);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border-top: 1px solid rgba(201, 151, 61, 0.3);
+    border-bottom: 1px solid rgba(201, 151, 61, 0.3);
+}
+
+.feature-item{
+    text-align: center;
+    padding: 50px 40px;
+    border-right: 1px solid rgba(201, 151, 61, 0.3);
+}
+
+.feature-item:last-child{ border-right: none; }
+
+.f-number{
+    display: block;
+    font-family: "Cinzel", serif;
+    font-weight: 900;
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+.f-label{
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    color: var(--cream);
+    letter-spacing: 1px;
+}
+
+.info{
+    padding: 100px 60px;
+    background: var(--roast);
+}
+
+.h-info{
+    max-width: 100vw;
+    margin: 0 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.brief-desc{
+    font-family: "EB Garamond", serif;
+    font-size: 1rem;
+    color: var(--ember);
+    letter-spacing: 2px;
+    font-style: italic;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.s-title{
+    font-family: "Cinzel", serif;
+    font-size: 3rem;
+    font-weight: 600;
+    color: var(--cream);
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.s-divider{
+    width: 170px;
+    height: 1px;
+    background: var(--gold);
+    margin: 20px 0;
+    opacity: 0.7;
+}
+
+.i-body{
+    font-family: "EB Garamond", serif;
+    font-size: 1.25rem;
+    color: var(--cream-dim);
+    line-height: 1.9;
+    margin-top: 24px;
+}
+
+.h-info-btn{
+    margin-top: 40px;
+}
+
+#h-info-btn{
+    text-decoration: none;
+    font-family: "Cinzel", serif;
+    font-size: 0.8rem;
+    letter-spacing: 5px;
+    color: var(--ash);
+    background: var(--gold);
+    padding: 20px 45px;
+    border: 1px solid var(--gold);
+    display: inline-block;
+    transition: all 0.3s;
+}
+
+#h-info-btn:hover{
+    color: var(--ash);
+    background: var(--gold-light);
+    border: 1px solid var(--gold);
+    transform: translateY(-3px);
+}
+
+.h-cards{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.h-card{
+    background: var(--ash);
+    padding: 35px;
+    border: 1px solid rgba(201, 151, 61, 0.12);
+}
+
+#h-card-1{ border-left: 3px solid var(--gold); }
+#h-card-2{ border-left: 3px solid var(--ember); }
+
+.h-card-name{
+    font-family: "Cinzel", serif;
+    font-size: 0.9rem;
+    color: var(--gold);
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.h-card-desc{
+    font-family: "EB Garamond", serif;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--cream-dim);
+    line-height: 1.7;
+}
+
+.h-card-price{
+    font-family: "Cinzel", serif;
+    font-size: 0.9rem;
+    color: var(--cream-dim);
+    margin-top: 15px;
+}
+
+.h-menu-btn{
+    text-align: right;
+}
+
+.h-menu-btn a{
+    text-decoration: none;
+    font-family: "Cinzel", serif;
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+    color: var(--gold);
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+    transition: all 0.3s;
+}
+
+.h-menu-btn a:hover{
+    color: var(--gold-light);
+    border-bottom: 1px solid var(--gold-light);
+}
+
+.h-quote{
+    padding: 120px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.h-quote-bg{
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Cinzel", serif;
+    font-size: 11rem;
+    font-weight: 900;
+    color: rgba(201, 151, 61, 0.03);
+    letter-spacing: 20px;
+    user-select: none;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.h-quote-inner{
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.h-quote-text{
+    font-family: "EB Garamond", serif;
+    font-size: 2.5rem;
+    font-style: italic;
+    color: var(--cream);
+    line-height: 1.5;
+    margin-bottom: 32px;
+}
+
+.h-quote-divider{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.h-quote-line{
+    height: 0.5px;
+    width: 30px;
+    background:var(--ember) ;
+}
+
+.h-quote-txt{
+    font-family: "Cinzel", serif;
+    font-size: 10px;
+    color: var(--ember);
+    letter-spacing: 5px;
+}
+
+.h-reserve-btn{
+    text-decoration: none;
+    color: var(--cream);
+    font-family: "Cinzel", serif;
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+    padding: 15px 45px;
+    border: 0.5px solid var(--gold);
+    display: inline-block;
+    transition: all 0.3s;
+}
+
+.h-reserve-btn:hover{
+    color: var(--gold);
+    border: 0.5px solid var(--gold);
+    transform: translateY(-3px);
+}
+
+#about-page{
+    padding-top: 5%;
+}
+
+.a-hero{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    min-height: 60vh;
+    padding: 80px 60px;
+}
+
+.about-bg{
+    position: absolute;
+    font-family: "Cinzel", serif;
+    font-size: 15rem;
+    font-weight: 900;
+    color: rgba(201, 151, 61, 0.04);
+    letter-spacing: 20px;
+    user-select: none;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.about-content{
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 150px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.about-text-block{
+    margin-bottom: 15px;
+}
+
+.section-text{
+    font-family: "EB Garamond", serif;
+    font-size: 1rem;
+    color: var(--ember);
+    letter-spacing: 5px;
+    font-style: italic;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.section-title{
+    font-family: "Cinzel", serif;
+    font-size: 2.6rem;
+    font-weight: 600;
+    color: var(--cream);
+    letter-spacing: 3px;
+    line-height: 1.2;
+}
+
+.about-sect-divider{
+    width: 100px;
+    height: 0.5px;
+    background: var(--gold);
+    margin: 24px 0
+}
+
+.about-body{
+    font-size: 1.2rem;
+    line-height: 1.9;
+    color: var(--cream-dim);
+    margin-top: 24px;
+}
+
+.about-frame{
+    position: relative;
+    display: inline-block;
+    border: 0.5px solid rgba(201, 151, 61, 0.4);
+    padding: 12px;
+    background: var(--roast) ;
+}
+
+.about-frame::before{
+    content: "";
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    right: 6px;
+    bottom: 6px;
+    border: 0.5px solid rgba(201, 151, 61, 0.2);
+    border-radius: 5%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+img{
+    display: block;
+    width: 100%;
+}
+
+.a-values{
+    background: var(--deep);
+    padding: 100px 60px;
+}
+
+.value-inner{ 
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.a-value-header{
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.value-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2px;
+}
+
+.value-card{
+    background-color: var(--ash);
+    padding: 45px 35px;
+    border: 1px solid rgba(201, 151, 61, 0.2);
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.value-card::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+    transform: scaleX(0);
+    transition: all 0.5s;
+}
+
+.value-card:hover{ background:rgba(201, 152, 61, 0.1);}
+.value-card:hover::before{ transform: scaleX(1); }
+
+.value-number{
+    font-family: "Cinzel", serif;
+    font-size: 1.75rem;
+    color: var(--gold);
+    margin-bottom: 25px;
+    display: block;
+}
+
+.value-title{
+    font-family: "Cinzel", serif;
+    font-size: 1.2rem;
+    color: var(--cream);
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.value-text{
+    font-family: "EB Garamond", serif;
+    font-size: 1rem;
+    font-style: italic;
+    color: var(--cream-dim);
+    line-height: 1.8;
+}
+
+.a-quote{
+    padding: 100px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.a-quote-inner{
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.quote{
+    font-family: "EB Garamond", serif;
+    font-size: 2.1rem;
+    font-style: italic;
+    color: var(--cream);
+    line-height: 1.5;
+    border-left: 2px solid var(--gold);
+    padding-left: 32px;
+    text-align: left;
+    margin-bottom: 24px;
+    margin-top: 32px;
+}
+
+.quote-attr{
+    font-family: "Cinzel", serif;
+    font-size: 0.7em;
+    letter-spacing: 5px;
+    color: var(--ember);
+    text-align: left;
+    padding-left: 35px;
+}
+
+.a-quote-btn{ margin-top: 50px; }
+
+#a-quote-btn{
+    text-decoration: none;
+    font-family: "Cinzel", serif;
+    font-size: 0.8rem;
+    letter-spacing: 5px;
+    color: var(--ash);
+    background: var(--gold);
+    padding: 20px 45px;
+    border: 1px solid var(--gold);
+    display: inline-block;
+    transition: all 0.3s;
+}
+
+#a-quote-btn:hover{
+    background: var(--gold-light);
+    border: 1px solid var(--gold);
+    transform: translateY(-3px);
+}
+
+#menu-page{ padding: 100px; }
+
+.m-hero{
+    position: relative;
+    overflow: hidden;
+    padding: 80px 60px 60px;
+    text-align: center;
+}
+
+.m-hero-bg{
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.m-hero-bg-text{
+    font-family: "Cinzel", serif;
+    font-size: 13rem;
+    font-weight: 900;
+    color: rgba(201, 151, 61, 0.04);
+    letter-spacing: 20px;
+    user-select: none;
+    white-space: nowrap;
+}
+
+.m-hero-inner{
+    position: relative;
+    z-index: 1;
+}
+
+.m-hero-divider{
+    width: 50px;
+    height: 0.5px;
+    background: var(--gold);
+    margin: 24px auto;
+}
+
+.m-hero-content{
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--cream-dim);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.menu-tabs{
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    margin: 50px auto 0;
+    border: 1px solid rgba(201, 151, 61, 0.2);
+    max-width: 620px;
+    position: relative;
+    z-index: 1;
+}
+
+.menu-tab{
+    flex: 1;
+    padding: 16px 24px;
+    font-family: "Cinzel", serif;
+    font-size: 0.8rem;
+    letter-spacing: 5px;
+    color: var(--cream-dim);
+    background: transparent;
+    border: none;
+    border-right: 1px solid rgba(201, 151, 61, 0.2);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.menu-tab:last-child{ border-right: none; }
+.menu-tab.active{
+    background: var(--gold);
+    color: var(--ash);
+}
+
+.menu-tab:hover:not(.active){
+    background: var(--roast);
+    color: var(--cream);
+}
+
+.menu-cat{
+    display: none;
+    padding: 60px;
+}
+.menu-cat.active{ display: block; }
+
+.menu-cat-inner{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.menu-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2px;
+}
+
+.menu-card{
+    background: var(--roast);
+    padding: 36px 32px;
+    border: 1px solid rgba(201, 151, 61, 0.1);
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.menu-card::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+    transform: scaleX(0);
+    transition: all 0.3s;
+}
+
+.menu-card:hover{
+    background: #261E12;
+    transform: translateY(-4px);
+}
+
+.menu-card:hover::after{ transform: scaleX(1); }
+
+.menu-card-num{
+    font-family: "Cinzel, serif";
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+    color: var(--ember);
+    margin-bottom: 20px;
+}
+
+.menu-card-name{
+    font-family: "Cinzel", serif;
+    font-size: 1.1rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.menu-card-desc{
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    color: var(--cream-dim);
+    line-height: 1.75;
+}
+
+.menu-card-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(201, 151, 61, 0.2);
+}
+
+.menu-card-price{
+    font-family: "Cinzel", serif;
+    color: var(--cream);
+    letter-spacing: 2px;
+}
+
+.menu-card-tag{
+    font-family: "EB Garamond", serif;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--ember);
+    letter-spacing: 2px;
+}
+
+.menu-note{
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    margin-top: 48px;
+    text-align: center;
+    margin-top: 48px;
+    color: var(--cream-faint);
+    letter-spacing: 1px;
+}
+
+.limited-header{
+    text-align: center;
+    padding: 40px 0 60px;
+}
+
+.limited-title{
+    font-family: "Cinzel", serif;
+    font-size: 1.8rem;
+    color: var(--cream);
+    letter-spacing: 3px;
+    margin-top: 16px;
+}
+
+.limited-divider{
+    width: 100px;
+    height: 0.5px;
+    background: var(--gold);
+    margin: 24px auto;
+}
+
+.limited-content{
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--cream-dim);
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+#limited-num{
+    color: var(--gold);
+}
+
+#visit-page { padding: 100px; }
+
+.v-hero{
+    padding: 80px 60px 60px;
+    text-align: center;
+}
+
+.v-divider{
+    width: 100px;
+    height: 0.5px;
+    background: var(--gold);
+    margin: 24px auto;
+}
+
+.v-hero-content{
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--cream-dim);
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.visit-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    aspect-ratio: 16/9;
+    gap: 2px;
+    max-width: 1100px;
+    margin: 60px auto 60px;
+    padding: 0 60px;
+}
+
+.visit-card{
+    background: var(--roast);
+    padding: 50px 45px;
+    border: 1px solid rgba(201, 151, 61, 0.2);
+}
+
+.v-card-label{
+    font-family: "Cinzel", serif;
+    font-size: 0.8rem;
+    letter-spacing: 5px;
+    color: var(--ember);
+    margin-bottom: 20px;
+    display: block;
+}
+
+.v-card-title{
+    font-family: "Cinzel", serif;
+    font-size: 1.3rem;
+    color: var(--cream);
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hours-list{
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.hrs-row{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(201, 151, 61, 0.2);
+    font-family: "EB Garamond", serif;
+    font-size: 1rem;
+}
+
+.hrs-row:last-child{ border-bottom: none; }
+.hrs-day{ color: var(--cream-dim); }
+.hrs-time{ color: var(--gold); letter-spacing: 1px; }
+
+.address{ margin-bottom: 32px; }
+.address p{
+    font-family: "EB Garamond", serif;
+    font-size: 1.15rem;
+    color: var(--cream-dim);
+    line-height: 1.9;
+}
+
+.address strong{
+    color: var(--cream);
+    font-style: normal;
+    font-weight: 500;
+}
+
+.v-card-divider{
+    width: 60px;
+    height: 0.5px;
+    background: var(--gold);
+    margin: 24px 0;
+}
+
+.v-contact{
+    font-family: "EB Garamond", serif;
+    font-size: 1.15rem;
+    color: var(--cream-dim);
+    line-height: 2;
+    margin-top: 8px;
+
+}
+
+.contact-form{
+    padding: 100px 60px;
+    background: var(--cream-faint);
+    margin: 0 -100px;
+}
+
+.c-form-inner{
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.contact-header{
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+#c-section-text{ color: var(--gold-light); }
+#c-section-title{ color: var(--ash); }
+
+#c-form-label{ color: var(--gold-light); }
+
+.job-offer{
+    padding: 100px 60px;
+    text-align: center;
+}
+
+.job-inner{
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.job-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    margin-top: 50px;
+}
+
+.job-card{
+    background: var(--roast);
+    padding: 35px 32px;
+    border: 1px solid rgba(201, 151, 61, 0.2);
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.job-name{
+    justify-self: left;
+    color: var(--ember);
+    font-family: "EB Garamond", serif;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.job-desc{
+    text-align: left;
+    color: var(--cream);
+    font-family: "EB Garamond", serif;
+    font-size: 1rem;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.job-submit{
+    font-family: "Cinzel", serif;
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    padding: 5px 20px;
+    cursor: pointer;
+    background: var(--gold-light);
+    border: none;
+    transition: all 0.3s;
+}
+
+.job-submit:hover{
+    background: var(--ash);
+    color: var(--cream);
+    border: 1px solid var(--gold);
+    transform: translateY(-2px);
+}
+
+#reservation-page{ padding-top: 100px; }
+
+.r-hero{
+    padding: 80px 60px 60px;
+    text-align: center;
+}
+
+.r-hero-divider{
+    width: 80px;
+    height: 0.5px;
+    background: var(--gold);
+    margin: 24px auto;
+}
+
+.r-hero-content{
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--cream-dim);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.r-inner{
+    max-width: 800px;
+    margin: 60px auto 0;
+    padding: 0 60px 100px;
+}
+
+.r-card{
+    background: var(--roast);
+    margin: 60px auto 0;
+    padding: 60px;
+}
+
+.r-card-title{
+    font-family: "Cinzel", serif;
+    font-size: 0.8rem;
+    letter-spacing: 5px;
+    color: var(--ember);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.form-row{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group{ margin-bottom: 24px; }
+
+.form-label{
+    display: block;
+    font-family: "Cinzel", serif;
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+    color: var(--ember);
+    margin-bottom: 10px;
+}
+
+.form-input, .form-textarea{
+    width: 100%;
+    padding: 15px 20px;
+    background: var(--roast);
+    border: 1px solid rgba(201, 151, 61, 0.2);
+    color: var(--cream);
+    font-family: "EB Garamond", serif;
+    font-size: 1.1rem;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.form-input:focus, .form-textarea:focus{
+    border-color: var(--gold);
+}
+
+.form-textarea{
+    resize: vertical;
+    min-height: 140px;
+}
+
+#r-form-textarea{ min-height: 100px; }
+
+.form-select{
+    width: 100%;
+    padding: 15px 20px;
+    background: var(--roast);
+    border: 1px solid rgba(201, 151, 61, 0.2);
+    color: var(--cream);
+    font-family: "EB Garamond", serif;
+    font-size: 1.1rem;
+    outline: none;
+    transition: all 0.3s;
+    appearance: none;
+    cursor: pointer;
+}
+
+.form-select:focus{ border-color: var(--gold); }
+
+.party-size-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 8px;
+}
+
+.party-btn{
+    padding: 15px;
+    text-align: center;
+    font-family: "Cinzael", serif;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    color: var(--cream-dim);
+    background: var(--ash);
+    border: 1px solid rgba(201, 151, 61, 0.15);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.form-submit{
+    width: 100%;
+    padding: 20px;
+    font-family: "Cinzel", serif;
+    font-size: 1rem;
+    letter-spacing: 5px;
+    background: var(--gold);
+    color: var(--ash);
+    border: none;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: all 0.3s;
+}
+
+.party-btn:hover, .party-btn.active{
+    background: var(--gold);
+    color: var(--ash);
+    border-color: var(--gold);
+}
+
+.reserve-note{
+    text-align: center;
+    margin-top: 20px;
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--cream-faint);
+}
+
+.success-message{
+    display: none;
+    text-align: center;
+    padding: 40px;
+    border: 1px solid rgba(201, 151, 61, 0.3);
+    margin-top: 32px;
+}
+
+.success-message.show{ display: block; }
+
+.success-icon{
+    font-family: "Cinzel", serif;
+    font-size: 2rem;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 15px;
+}
+
+.success-message p{
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    font-size: 1.5rem;
+    color: var(--cream-dim);
+}
+
+.form-submit:hover{
+    background: var(--gold-light);
+    transform: translateY(-2px);
+}
+
+footer{
+    background: var(--deep);
+    padding: 70px 60px 40px;
+    border-top: 1px solid rgba(201, 151, 61, 0.12);
+}
+
+.f-inner{
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+.f-logo{
+    font-family: "Cinzel", serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: 10px;
+    color: var(--gold);
+    margin-bottom: 6px;
+}
+
+.f-logo-attr{
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--ember);
+    letter-spacing: 5px;
+}
+
+.f-tagline{
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--cream-faint);
+    margin-top: 20px;
+    line-height: 1.7;
+}
+
+.f-column-title{
+    font-family: "Cinzel", serif;
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: var(--ember);
+    margin-bottom: 20px;
+}
+
+.f-links{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.f-links a{
+    font-family: "EB Garamond", serif;
+    font-size: 1rem;
+    color: var(--cream-dim);
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+}
+
+.f-links:hover{ color: var(--gold); }
+
+.audio-ctrl {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.mute-btn{
+    background: transparent;
+    border: 1px solid rgba(201, 151, 61, 0.3);
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 5px 5px;
+    transition: all 0.3s;
+}
+
+.mute-btn:hover{ border-color: var(--gold); }
+
+#vol-slider{
+    width: 100px;
+    height: 2px;
+    background: var(--cream);
+    appearance: none;
+    cursor: pointer;
+}
+
+#vol-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--gold);
+  cursor: pointer;
+}
+
+.f-hours-block{ margin-top: 32px; }
+
+.f-hour-text{
+    font-family: "EB Garamond", serif;
+    font-size: 1rem;
+    color: var(--cream-dim);
+    margin: 0 auto;
+}
+
+.f-bottom{
+    border-top: 1px solid rgba(201, 151, 61, 0.3);
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.f-copyright{
+    font-family: "EB Garamond", serif;
+    font-size: 0.9rem;
+    color: var(--cream-faint);
+    letter-spacing: 1px;
+}
+
+.toast{
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    z-index: 9000;
+    background-color: var(--roast);
+    border: 1px solid rgba(201, 151, 61, 0.4);
+    padding: 20px 32px;
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--cream);
+    transform: translateY(100px);
+    opacity: 0;
+    transition: all 0.3s;
+    pointer-events: none;
+}
+
+.toast.show{
+    transform: translateX(0);
+    opacity: 1;
+}
